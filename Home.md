@@ -69,6 +69,7 @@ This also give the details of multiple persons present in the image.
 ### Movie Information Page:
 
 This page gives the information of the movie,when we search for a particular movie.The details like Cast&Crew,Awards,Ratings and plot etc., are displayed.
+
 ![](https://github.com/kalyankilaru/ASE_Assignment3/blob/master/Documentation/Screenshots/Movie%20Info.png)
 
 ![](https://github.com/kalyankilaru/ASE_Assignment3/blob/master/Documentation/Screenshots/Movie%20Output.png)
